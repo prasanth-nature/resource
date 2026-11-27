@@ -1,8 +1,8 @@
 # resource
 
-online resources and open access.
+online resources and open access materials.
 
-![viktor vasnetsov - алёнушка](https://upload.wikimedia.org/wikipedia/commons/3/33/Vasnetsov_Alenushka.jpg "алёнушка")
+![viktor vasnetsov - алёнушка](https://upload.wikimedia.org/wikipedia/commons/3/33/Vasnetsov_Alenushka.jpg)
 
 ## contents
 
@@ -21,13 +21,9 @@ online resources and open access.
 
 ## 1. me
 
-- [note](https://archive.org/details/prasanth-standard-notes-export)
+- [notes](https://aridhiran.kurippu.workers.dev/?p=prasanth)
+- [youtube](https://www.youtube.com/@அறிதிறன்)
 - [archive](https://archive.org/details/@prasanth_kp)
-- [listed](https://listed.to/@prasanth)
-- [standard notes](https://app.standardnotes.com/)
-
-
-[back to contents](#contents)
 
 ---
 
@@ -80,8 +76,6 @@ online resources and open access.
 - [github](https://github.com/)
 - [sourceforge](https://sourceforge.net/)
 - [fediverse party](https://fediverse.party/en/miscellaneous/)
-
-[back to contents](#contents)
 
 ---
 
@@ -285,9 +279,6 @@ online resources and open access.
 - [hugging face](https://huggingface.co/)
 - [github](https://github.com/)
 - [opendatalab](https://opendatalab.org.cn/)
-- [dataverse](https://dataverse.org/)
-- [harvard dataverse](https://dataverse.harvard.edu/)
-- [edinburgh datashare](https://datashare.ed.ac.uk/)
 - [research data](https://researchdata.se/en)
 - [opensanctions](https://www.opensanctions.org/)
 - [gpt knowledge graph](https://gptkb.org/)
@@ -303,8 +294,6 @@ online resources and open access.
 - [iana](https://www.iana.org/)
 - [w3c](https://www.w3.org/)
 - [schema.org](https://schema.org/)
-
-[back to contents](#contents)
 
 ---
 
@@ -450,8 +439,6 @@ online resources and open access.
 - [clld](https://clld.org/)
 - [linguistic data consortium](https://www.ldc.upenn.edu/)
 
-[back to contents](#contents)
-
 ---
 
 ## 5. mathematics
@@ -471,8 +458,6 @@ online resources and open access.
 - [lean](https://lean-lang.org/)
 - [cambridge computer laboratory teaching](https://www.cl.cam.ac.uk/teaching/2526/lecturers.html)
 - [acm digital library](https://dl.acm.org/)
-
-[back to contents](#contents)
 
 ---
 
@@ -505,8 +490,6 @@ online resources and open access.
 - [cern and society foundation](https://cernandsocietyfoundation.cern/projects/)
 - [hal open archive](https://hal.science)
 
-[back to contents](#contents)
-
 ---
 
 ## 7. social
@@ -522,8 +505,6 @@ online resources and open access.
 - [un data](https://data.un.org/)
 - [bbc country profiles](http://news.bbc.co.uk/2/hi/country_profiles)
 
-[back to contents](#contents)
-
 ---
 
 ## 8. engineering
@@ -533,8 +514,6 @@ online resources and open access.
 - [software foundations](https://softwarefoundations.cis.upenn.edu/)
 - [programming language foundations in agda](https://plfa.github.io/)
 - [information retrieval book](https://www-nlp.stanford.edu/ir-book/)
-
-[back to contents](#contents)
 
 ---
 
@@ -569,9 +548,9 @@ online resources and open access.
 #### syllabus catalogue prompt
 
 ```text
-syllabus catalogues from universities
+list of syllabus catalogues from universities
 open access
-name, link
+include direct links
 
 university syllabus catalogues — open access
 ````
@@ -669,8 +648,6 @@ university syllabus catalogues — open access
 * [nsf public access repository](https://par.nsf.gov/)
 * [research networking and profiling systems](https://en.wikipedia.org/wiki/Comparison_of_research_networking_tools_and_research_profiling_systems)
 
-[back to contents](#contents)
-
 ---
 
 ## 10. cognification
@@ -703,8 +680,6 @@ university syllabus catalogues — open access
 * [morphology](https://archive.org/details/morphology_202511)
 * [open access linguistics](https://oaling.wordpress.com/)
 
-[back to cognification](#10-cognification) ·
-
 ### 10.2. philosophy
 
 #### overview
@@ -735,8 +710,6 @@ university syllabus catalogues — open access
 * [philosophical concepts category](https://en.wikipedia.org/wiki/category:philosophical_concepts)
 * [philosophy category](https://en.wikipedia.org/wiki/category:philosophy)
 
-[back to cognification](#10-cognification) ·
-
 #### ontology
 
 * [ontology collection](https://archive.org/details/ontology_202511)
@@ -749,8 +722,6 @@ university syllabus catalogues — open access
 * [ontology engineering](https://people.cs.uct.ac.za/~mkeet/oebook)
 * [information retrieval](https://github.com/ohsubd2k/bdk10-information-retrieval)
 
-[back to cognification](#10-cognification) ·
-
 #### logic
 
 * [open logic project](https://openlogicproject.org/)
@@ -758,8 +729,6 @@ university syllabus catalogues — open access
 * [carnap](https://carnap.io/)
 * [book of proof](https://richardhammack.github.io/bookofproof/)
 * [proofwiki](https://proofwiki.org)
-
-[back to cognification](#10-cognification) ·
 
 ### 10.3. psychology
 
@@ -786,6 +755,3 @@ university syllabus catalogues — open access
 - [cos 484 — natural language processing](https://princeton-nlp.github.io/cos484/)
 - [introduction to natural language processing](https://www.ai.uni-hannover.de/teaching/courses/inlp)
 - [foundations of statistical natural language processing](https://nlp.stanford.edu/fsnlp/)
-
-
-[back to cognification](#10-cognification) ·[back to contents](#contents)
