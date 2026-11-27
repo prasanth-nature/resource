@@ -48,6 +48,7 @@ online resources and open access materials.
 - [allen ai playground](https://playground.allenai.org/)
 - [hugging face chat](https://huggingface.co/chat/)
 - [microsoft copilot](https://copilot.microsoft.com)
+- [github copilot](https://github.com/copilot)
 - [grok](https://grok.com/)
 - [xprivo](https://www.xprivo.com/)
 - [duck.ai](https://duck.ai/)
